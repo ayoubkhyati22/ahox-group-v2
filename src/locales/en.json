@@ -1,0 +1,516 @@
+{
+  "nav": {
+    "casablanca": "Casablanca",
+    "dubai": "Dubai",
+    "frankfurt": "Frankfurt",
+    "pristina": "Pristina"
+  },
+  "hero": {
+    "title": "CONNECTING CAPITAL WITH OPPORTUNITY",
+    "subtitle": "Your Access to High-Yield Real Estate Markets of Tomorrow",
+    "cta": "Discover Investment Opportunities",
+    "scrollDown": "Scroll down"
+  },
+  "about": {
+    "tagline": "International Investment & Real Estate Connect",
+    "text": "As an independent investment facilitator, we link investors with vetted construction companies and real estate sellers in selected growth cities. Our goal: tailored real estate and construction investment concepts with sustainable returns."
+  },
+  "divisions": {
+    "title": "OUR SERVICES",
+    "subtitle": "We are the experts for construction services, real estate and security",
+    "construction": {
+      "title": "Construction & Management",
+      "description": "Professional construction services and project management"
+    },
+    "realEstate": {
+      "title": "Real Estate",
+      "description": "Real estate brokerage and investment consulting"
+    },
+    "security": {
+      "title": "Security",
+      "description": "Comprehensive security services"
+    },
+    "learnMore": "Learn More",
+    "inquireNow": "Inquire Now"
+  },
+  "value": {
+    "title": "WHY INVEST WITH US",
+    "subtitle": "We don't sell real estate – we structure investments.",
+    "benefits": [
+      {
+        "title": "Off-Market Access",
+        "description": "Exclusive access to projects not available on the public market"
+      },
+      {
+        "title": "Local Partners",
+        "description": "Verified construction companies and partners on-site in each city"
+      },
+      {
+        "title": "Custom Concepts",
+        "description": "Investment strategies tailored to your specific goals and risk profile"
+      },
+      {
+        "title": "Risk Reduction",
+        "description": "Reduced risk through thoroughly verified structures and processes"
+      },
+      {
+        "title": "Time Efficiency",
+        "description": "Save time with clear decision-making support and expert guidance"
+      },
+      {
+        "title": "Strategic Facilitation",
+        "description": "Your trusted partner from concept to closing"
+      }
+    ],
+    "engineering": "Value Engineering",
+    "proven": "Proven",
+    "frameworks": "Frameworks",
+    "investIn": "Invest In",
+    "technicalExcellence": "Technical Excellence in Every Transaction."
+  },
+  "services": {
+    "title": "OUR INVESTMENT PROCESS",
+    "subtitle": "One point of contact – multiple markets",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Investor Needs Analysis",
+        "description": "We analyze your budget, target returns, risk tolerance, and preferred location to understand your investment goals."
+      },
+      {
+        "number": "02",
+        "title": "Project Matching",
+        "description": "Selection of suitable construction companies and sellers that align with your requirements."
+      },
+      {
+        "number": "03",
+        "title": "Concept Development",
+        "description": "We develop the investment structure, construction or purchase model, and return scenarios."
+      },
+      {
+        "number": "04",
+        "title": "Facilitation & Coordination",
+        "description": "Professional coordination between investor, construction company, and seller."
+      },
+      {
+        "number": "05",
+        "title": "Support Until Closing",
+        "description": "Continuous support and guidance throughout the entire investment process."
+      }
+    ]
+  },
+  "cities": {
+    "title": "INVESTMENT MARKETS",
+    "subtitle": "Four Strategic Cities with Distinct Investment Profiles",
+    "locations": "Locations"
+  },
+  "cta": {
+    "title": "Ready to Build Your Portfolio?",
+    "subtitle": "For people who want their capital to work, not just sit idle.",
+    "button": "Request Personal Investment Analysis",
+    "secondaryButton": "Gain Access to Exclusive Projects"
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "tagline": "Smart Capital. Strong Connections.",
+    "contact": "Contact Us",
+    "locations": "Our Locations",
+    "services": "Our Services",
+    "readyToStart": "Ready to start your project?",
+    "getInTouch": "Get in Touch",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "impressum": "Impressum",
+    "datenschutz": "Datenschutz",
+    "ceo": "CEO",
+    "address": "Address",
+    "phone": "Phone",
+    "email": "Email",
+    "website": "Website",
+    "communications": "Communications",
+    "ourNetwork": "Our Network",
+    "sectors": "Sectors",
+    "backToTop": "Back to top"
+  },
+  "whatsapp": {
+    "message": "Hello, I'm interested in investment opportunities.",
+    "directChannel": "Direct Channel",
+    "highPriorityResponse": "High-Priority Response",
+    "institutionalDesk": "Institutional Desk",
+    "officialInquiries": "Official Inquiries"
+  },
+  "locations": {
+    "casablanca": {
+      "title": "Casablanca",
+      "subtitle": "Emerging market with strong growth potential",
+      "description": "Casablanca offers opportunities where markets are just emerging. Rapid urbanization and increasing demand for residential and commercial properties create attractive entry prices.",
+      "idealFor": "Ideal for:",
+      "features": [
+        "Early-stage investments",
+        "Project developments",
+        "Long-term growth"
+      ],
+      "highlights": [
+        "Rapid urbanization",
+        "Increasing demand for residential & commercial properties",
+        "Attractive entry prices",
+        "Growing business sector"
+      ]
+    },
+    "dubai": {
+      "title": "Dubai",
+      "subtitle": "Dynamic growth & above-average returns",
+      "description": "Dubai represents speed, growth, and global capital flow. With tax-free income and international demand, it's the perfect market for cash-flow oriented investments.",
+      "idealFor": "Ideal for:",
+      "features": [
+        "Cash-flow oriented investments",
+        "Short- & medium-term returns",
+        "International portfolios"
+      ],
+      "highlights": [
+        "Tax-free income",
+        "International demand",
+        "Modern new developments",
+        "Fast project cycles"
+      ]
+    },
+    "frankfurt": {
+      "title": "Frankfurt am Main",
+      "subtitle": "Stability & long-term security",
+      "description": "Frankfurt stands for security, stability, and predictable returns. As Europe's financial hub, it offers high demand for residential and commercial real estate with a strong rental market.",
+      "idealFor": "Ideal for:",
+      "features": [
+        "Capital preservation",
+        "Long-term returns",
+        "Core & Core+ investments"
+      ],
+      "highlights": [
+        "Europe's financial hub",
+        "High demand for residential & commercial real estate",
+        "Strong rental market",
+        "Stable economic environment"
+      ]
+    },
+    "pristina": {
+      "title": "Pristina",
+      "subtitle": "Undervalued market with high upside potential",
+      "description": "Pristina is a market for investors who think ahead. With a young population, low entry costs, and few professional investors, it offers first-mover advantages.",
+      "idealFor": "Ideal for:",
+      "features": [
+        "Developers",
+        "Construction investments",
+        "Higher-margin opportunities"
+      ],
+      "highlights": [
+        "Young population",
+        "Low entry costs",
+        "Rising demand for new builds",
+        "First-mover advantage"
+      ]
+    }
+  },
+  "targetAudience": {
+    "title": "WHO WE WORK WITH",
+    "subtitle": "For people who want their capital to work, not just sit idle.",
+    "investors": [
+      "Private Investors",
+      "Entrepreneurs",
+      "Family Offices",
+      "Capital Investors",
+      "Wealth Builders & Diversifiers"
+    ],
+    "profiles": "Profiles"
+  },
+  "construction": {
+    "hero": {
+      "tagline": "AHOX GmbH",
+      "title": "Efficiency at",
+      "titleBold": "Construction Site",
+      "description": "Professional brokerage of construction services – We connect builders with the most qualified professionals in the industry."
+    },
+    "philosophy": {
+      "title": "Strategic Brokerage for",
+      "titleAccent": "highest quality standards",
+      "text1": "The brokerage of construction services plays a crucial role in the modern construction industry. We at AHOX GmbH support builders in finding the right partners for planning, execution and completion.",
+      "text2": "We place the greatest emphasis on checking references, experience and certifications. Our goal is a smooth and efficient implementation of your construction projects - from residential buildings to commercial projects.",
+      "quote": "We promote collaboration and efficiency in the construction industry through qualified selection.",
+      "constructionManagement": "Construction Management"
+    },
+    "services": {
+      "title": "Our Area of Responsibility",
+      "subtitle": "Comprehensive Construction Services",
+      "categories": {
+        "interior": {
+          "title": "Interior Finishing & Craftsmanship",
+          "items": ["Flooring Works", "Painting & Plastering", "Drywall & Wallpapering", "Door & Frame Installation"]
+        },
+        "energy": {
+          "title": "Energy & Renovation",
+          "items": ["Energy Modernization", "Facade Construction & Roofing", "Solar Energy", "Efficient Heating Technology"]
+        },
+        "technical": {
+          "title": "Technology & Exterior",
+          "items": ["Electrical Work", "Heating / Plumbing", "Garden & Landscaping", "Windows & Awnings"]
+        },
+        "logistics": {
+          "title": "Logistics & Management",
+          "items": ["Demolition Work", "Moving Coordination", "Building Cleaning", "Interior & Exterior Design"]
+        }
+      }
+    },
+    "value": {
+      "title": "Added Value through",
+      "titleAccent": "Professional Management.",
+      "benefits": [
+        {
+          "title": "Contract & Condition Negotiation",
+          "description": "We support in the preparation of contracts and clarify financial agreements to avoid misunderstandings and disputes."
+        },
+        {
+          "title": "Quality Assurance",
+          "description": "The selection of service providers is based on strict criteria regarding certification and project experience."
+        },
+        {
+          "title": "Benefits for Service Providers",
+          "description": "We increase the visibility and reach of our partner companies and thus enable the expansion of their business field."
+        }
+      ],
+      "promise": {
+        "title": "Our Promise",
+        "text": "Whether it's the construction of residential buildings, commercial buildings or infrastructure projects - AHOX GmbH is your central anchor point for the success and quality of your construction projects.",
+        "signature": "AHOX Team"
+      }
+    }
+  },
+  "realEstate": {
+    "hero": {
+      "tagline": "AHOX GmbH",
+      "title": "Excellence in",
+      "titleBold": "Real Estate Brokerage",
+      "description": "Your strategic partner for the brokerage of real estate and land - professional, market-oriented and discreet."
+    },
+    "philosophy": {
+      "title": "The Bridge between",
+      "titleAccent": "Supply and Demand",
+      "text1": "The brokerage of real estate is a significant activity in the real estate industry. AHOX GmbH serves as a specialized brokerage company between potential buyers and sellers of real estate and land.",
+      "text2": "Our goal is to handle the sales process efficiently and smoothly. We rely on sound expertise about local markets, legal frameworks and proven negotiation techniques.",
+      "discretion": "Discretion",
+      "expertKnowledge": "Expert Knowledge"
+    },
+    "services": {
+      "title": "Services",
+      "subtitle": "Our Area of Responsibility in Brokerage",
+      "items": [
+        {
+          "title": "Real Estate Acquisition",
+          "description": "We actively search for potential sale objects through targeted research and our extensive network of owners and project developers."
+        },
+        {
+          "title": "Market-Based Valuation",
+          "description": "Sound valuation based on in-depth knowledge of local markets and legal frameworks."
+        },
+        {
+          "title": "Negotiation Management",
+          "description": "Professional coordination between buyer and seller to clarify prices, conditions and contract details."
+        }
+      ]
+    },
+    "process": {
+      "title": "The AHOX Way to Success.",
+      "description": "After the property has been found for you, we accompany you through every crucial step of the transaction.",
+      "checklist": [
+        "Targeted acquisition of sale objects",
+        "Professional real estate valuation",
+        "Cooperation with construction companies",
+        "Conducting viewings",
+        "Final contract negotiations"
+      ],
+      "steps": [
+        {
+          "title": "Research & Acquisition",
+          "text": "We identify potentials through cooperations with project developers."
+        },
+        {
+          "title": "Valuation & Market Check",
+          "text": "Analysis of local market conditions for an optimal pricing strategy."
+        },
+        {
+          "title": "Negotiation & Clarification",
+          "text": "We conduct negotiations with owners about prices and conditions."
+        },
+        {
+          "title": "Completion Support",
+          "text": "Complete support until protocol and handover."
+        }
+      ]
+    }
+  },
+  "security": {
+    "hero": {
+      "tagline": "AHOX GmbH",
+      "title": "Security through",
+      "titleBold": "Competence",
+      "description": "Your specialized partner for the brokerage of professional security services - Customized, reliable and at the highest level."
+    },
+    "philosophy": {
+      "title": "Brokerage of",
+      "titleAccent": "Security Solutions",
+      "text1": "AHOX GmbH specializes in the brokerage of professional security services. We serve as a strategic link between customers and first-class security companies.",
+      "text2": "We work closely with a variety of certified partners to offer you customized solutions. Whether banks, office buildings, retail or exclusive residential complexes - we find the right experts for your protection.",
+      "values": [
+        {
+          "title": "Careful Selection",
+          "description": "Regularly trained personnel"
+        },
+        {
+          "title": "Highest Standards",
+          "description": "Quality in every scenario"
+        }
+      ]
+    },
+    "services": {
+      "title": "Service Portfolio",
+      "subtitle": "Comprehensive Security Concepts",
+      "items": [
+        {
+          "title": "Security Services",
+          "description": "Armed or unarmed security forces to protect persons, events or facilities."
+        },
+        {
+          "title": "Surveillance Systems",
+          "description": "Installation and maintenance of alarm systems, video surveillance and state-of-the-art access control systems."
+        },
+        {
+          "title": "Security Consulting",
+          "description": "Expert analysis and development of customized security concepts for companies and private individuals."
+        },
+        {
+          "title": "Cybersecurity",
+          "description": "Identification and defense against online threats such as hacking, data leaks and digital fraud."
+        },
+        {
+          "title": "Security Training",
+          "description": "Professional training in first aid, self-defense and fire protection for hazard prevention."
+        },
+        {
+          "title": "Detective Services",
+          "description": "Private detectives for the investigation of crimes, fraud cases or other legal matters."
+        },
+        {
+          "title": "Risk Management",
+          "description": "Risk assessment and creation of action plans for effective risk minimization."
+        },
+        {
+          "title": "Event Protection",
+          "description": "Comprehensive security for concerts, fairs or sporting events through qualified personnel."
+        }
+      ]
+    },
+    "sectors": {
+      "title": "Values & Focus.",
+      "description": "We place great value on reliability and customer satisfaction. Our focus is on sectors that require the highest precision.",
+      "items": [
+        "Banks & Financial Sector",
+        "Office Buildings & Industry",
+        "Retail & Department Stores",
+        "Residential Complexes & Private Estates"
+      ],
+      "values": [
+        {
+          "title": "Reliability",
+          "description": "We guarantee constant availability and on-time execution of all security services."
+        },
+        {
+          "title": "Competence",
+          "description": "Through our network, we only access certified specialists with many years of experience."
+        },
+        {
+          "title": "Transparency",
+          "description": "Clear communication and detailed deployment planning are the basis of our brokerage activities."
+        },
+        {
+          "title": "Quality Assurance",
+          "description": "Constant control of brokered services according to the most modern quality standards."
+        }
+      ]
+    }
+  },
+  "locationPage": {
+    "elevated": "ELEVATED",
+    "structures": "STRUCTURES.",
+    "facilitation": "FACILITATION",
+    "description": "Through sharp execution and zero-tolerance for compromise, we've defined the skyline of {{location}}. Our process combines architectural integrity with commercial precision.",
+    "features": ["Concept Analysis", "Strategic Sourcing", "Structural Management"],
+    "contact": {
+      "title": "PARTNER WITH US IN",
+      "inquire": "Inquire",
+      "description": "Bring professional engineering and construction management to your next venture. We operate with radical transparency.",
+      "email": "Electronic Mail",
+      "phone": "Telephone Connection",
+      "button": "Request Details",
+      "officialEmail": "Official Email",
+      "telephone": "Telephone",
+      "facilitatingEntry": "Facilitating entry into {{location}}'s high-growth assets."
+    },
+    "stats": {
+      "investmentRange": "Investment Range",
+      "germanCities": "German Cities for Real-Estate Investment",
+      "financialInstitutions": "Financial Institutions",
+      "investorNationalities": "Investor Nationalities",
+      "economicCapital": "Economic Capital of Morocco",
+      "growthDistricts": "High-Growth Urban Districts",
+      "demandConcentration": "National Real-Estate Demand Concentration",
+      "personalTax": "Personal Income Tax",
+      "globalCities": "Global Real-Estate Investment Cities",
+      "fastestGrowing": "Fastest-Growing Market in Kosovo",
+      "diasporaDemand": "Diaspora-Driven Demand",
+      "residentialMarket": "High-Growth Residential Market"
+    },
+    "officeLocation": "Office Location",
+    "enterMarket": "Enter Market",
+    "viewPhase": "View Phase",
+    "targetProfiles": "TARGET PROFILES",
+    "locationDesk": "Location Desk"
+  },
+  "common": {
+    "selectLanguage": "Select Language",
+    "constructionManagement": "Construction Management",
+    "discretion": "Discretion",
+    "knowledge": "Expert Knowledge",
+    "quality": "Quality",
+    "projectManagement": "Project Management",
+    "riskProfile": "Risk Profile",
+    "minimizedExposure": "Minimized Exposure",
+    "assetGrowth": "Asset Growth",
+    "precisionTargets": "Precision Targets",
+    "howWeWork": "How We Work",
+    "structuredProcess": "Structured Process",
+    "professionalSupport": "Professional Support",
+    "provenResults": "Proven Results",
+    "yourInvestmentPartner": "Your Investment Partner",
+    "internationalRealEstate": "International real estate investments.",
+    "personallyFacilitated": "Personally facilitated. Strategically structured.",
+    "globalNetwork": "Global Network",
+    "connectingInvestors": "Connecting investors across four strategic markets",
+    "verifiedPartners": "Verified Partners",
+    "vettedConstruction": "Vetted construction companies and real estate professionals",
+    "sustainableReturns": "Sustainable Returns",
+    "tailoredInvestment": "Tailored investment concepts with long-term value",
+    "international": "International",
+    "stability": "Stability",
+    "strategy": "Strategy"
+  },
+  "contact": {
+    "getInTouch": "Get in Touch"
+  },
+  "companyInfo": {
+    "name": "AHOX GmbH",
+    "legalName": "AHOX GmbH",
+    "address": {
+      "street": "Ostendstraße 80",
+      "postalCode": "60314",
+      "city": "Frankfurt a.M.",
+      "country": "Germany"
+    }
+  }
+}

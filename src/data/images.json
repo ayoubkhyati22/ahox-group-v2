@@ -1,0 +1,89 @@
+{
+    "logos": {
+      "mainWhite": "/images/ahox-group-main-logo-white.png",
+      "mainColor": "/images/ahox-group-main-logo.svg",
+      "construction": "/images/ahox-construction-management-logo.svg",
+      "realEstate": "/images/ahox-real-estate-logo.svg",
+      "security": "/images/ahox-security-logo.svg"
+    },
+    "hero": {
+      "slides": [
+        {
+          "id": "modern-building-1",
+          "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&h=1080&fit=crop",
+          "alt": "Modern Office Building"
+        },
+        {
+          "id": "residential-complex",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/%D8%B9%D9%85%D8%A7%D8%B1%D8%A9_%D9%85%D8%A7%D8%BA%D8%A7%D9%8A.jpg",
+          "alt": "Residential Complex"
+        },
+        {
+          "id": "construction-site",
+          "url": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=1920&h=1080&fit=crop",
+          "alt": "Construction Site"
+        },
+        {
+          "id": "architecture-detail",
+          "url": "https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=1920&h=1080&fit=crop",
+          "alt": "Modern Architecture Detail"
+        }
+      ]
+    },
+    "cities": {
+      "casablanca": {
+        "hero": "https://images.unsplash.com/photo-1538230575309-59dfc388ae36?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FzYWJsYW5jYXxlbnwwfHwwfHx8MA%3D%3D",
+        "thumbnail": "https://images.unsplash.com/photo-1538230575309-59dfc388ae36?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2FzYWJsYW5jYXxlbnwwfHwwfHx8MA%3D%3D",
+        "alt": "Casablanca Skyline"
+      },
+      "dubai": {
+        "hero": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80",
+        "thumbnail": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80",
+        "alt": "Dubai Skyline"
+      },
+      "frankfurt": {
+        "hero": "https://wallpapercave.com/wp/wp1917634.jpg",
+        "thumbnail": "https://wallpapercave.com/wp/wp1917634.jpg",
+        "alt": "Frankfurt Skyline"
+      },
+      "pristina": {
+        "hero": "https://wallpapercat.com/w/full/7/d/b/1631033-1920x1080-desktop-full-hd-pristina-background-image.jpg",
+        "thumbnail": "https://wallpapercat.com/w/full/7/d/b/1631033-1920x1080-desktop-full-hd-pristina-background-image.jpg",
+        "alt": "Pristina Mountain View"
+      }
+    },
+    "construction": {
+      "hero": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?q=80&w=2070&auto=format&fit=crop",
+      "gallery": [
+        {
+          "id": "architecture-1",
+          "url": "https://images.unsplash.com/photo-1503387762-592dea58ef23?q=80&w=1000&auto=format&fit=crop",
+          "alt": "Modern Architecture Design"
+        },
+        {
+          "id": "engineering-1",
+          "url": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1000&auto=format&fit=crop",
+          "alt": "Engineering Excellence"
+        }
+      ]
+    },
+    "realEstate": {
+      "hero": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2070&auto=format&fit=crop",
+      "gallery": [
+        {
+          "id": "luxury-home",
+          "url": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1000&auto=format&fit=crop",
+          "alt": "Luxury Property"
+        },
+        {
+          "id": "modern-architecture",
+          "url": "https://images.unsplash.com/photo-1582408921715-18e7806365c1?q=80&w=1000&auto=format&fit=crop",
+          "alt": "Modern Architecture"
+        }
+      ]
+    },
+    "security": {
+      "hero": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?q=80&w=2070&auto=format&fit=crop",
+      "consulting": "https://images.unsplash.com/photo-1454165833767-027eeef1596e?q=80&w=1000&auto=format&fit=crop"
+    }
+  }
